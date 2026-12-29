@@ -1,8 +1,8 @@
-# Smart GPS & Radars Fixes All-in-One (ESX)
+# Smart GPS & Radars Fixes All-in-One (ESX, QBcore, Qbox)
 
 Script FiveM pour ESX, présenté ici sans les fichiers du script. Pour consulter les informations du produit et l'acheter, passe par la boutique Tebex.
 
-Smart GPS & Radars Fixes — All-in-One (ESX)
+Smart GPS & Radars Fixes — All-in-One (ESX, QBcore, Qbox)
 
 ## Vidéo de présentation
 
@@ -27,12 +27,12 @@ Gestion des Catégories & Points GPS : créez vos propres catégories personnali
 Sauvegarde automatique : toutes vos modifications sont enregistrées de façon persistante dans data.json et synchronisées en temps réel à tous les joueurs.
 Exports inclus : compatible pour recevoir des radars mobiles depuis d'autres scripts (ex: Opérateur Radar).
 ⚙️ Configuration & Technique
-Framework : ESX (es_extended)
+Framework : (ESX, QBcore, Qbox)
 Protection : Protégé par Cfx.re Asset Escrow (config.lua et data.json entièrement ouverts et modifiables)
 Optimisation : Ultra léger (veille intelligente à pied et hors véhicule)
 Touche par défaut : J (modifiable dans les touches FiveM) ou commande /gps
 🇬🇧 English Version
-Smart GPS & Fixed Speed Cameras — All-in-One (ESX)
+Smart GPS & Fixed Speed Cameras — All-in-One (ESX, QBcore, Qbox)
 
 Upgrade your FiveM server's driving and road management experience with Smart GPS & Fixed Speed Cameras. This all-in-one resource combines a next-gen navigation UI, fully customizable speed cameras, and an in-game admin panel — all wrapped in a sleek, modern glassmorphism design with subtle neon blue & purple accents.
 
@@ -53,7 +53,7 @@ Custom Categories & POI Management: create your own custom GPS categories (name,
 Auto-Save: every change is persistently saved to data.json and synced in real time to all players.
 Developer Exports: ready to accept dynamic/mobile speed cameras from external scripts.
 ⚙️ Technical Info
-Framework: ESX (es_extended)
+Framework: (ESX, QBcore, Qbox)
 Protection: Protected via Cfx.re Asset Escrow (config.lua and data.json remain fully open & editable)
 Optimization: Lightweight & optimized (smart sleep when on foot)
 Default Keybind: J (rebindable in FiveM settings) or /gps command
